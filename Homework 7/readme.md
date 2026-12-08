@@ -126,7 +126,7 @@ All components share a common ground (GND).
 
 ### Demo video
 
-[Watch the Traffic Racer demo](https)
+[Watch the Traffic Racer demo]([https](https://youtu.be/QVEe-xzZkOc))
 
 
 ## Project Structure
