@@ -122,7 +122,7 @@ All components share a common ground (GND).
 
 ### Assembled circuit
 
-![Assembled Traffic Racer circuit](assembled-circuit.jpg)
+![Assembled Traffic Racer circuit](assembled-circuit.jpeg)
 
 ### Demo video
 
